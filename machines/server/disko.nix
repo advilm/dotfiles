@@ -1,4 +1,6 @@
 {config, ...}: {
+  sops.secrets."zfs/media_key" = {};
+  sops.secrets."zfs/databases_key" = {};
   disko = {
     devices = {
       disk.system = {
@@ -105,16 +107,27 @@
           atime = "off";
         };
 
-        mountpoint = "/zp0";
-
         datasets = {
           media = {
             type = "zfs_fs";
+            mountpoint = "/zp0/media";
             options = {
-              mountpoint = "/zp0/media";
+              mountpoint = "legacy";
               encryption = "aes-256-gcm";
               keyformat = "passphrase";
-              keylocation = "file:///run/secrets/zfs_media_key";
+              keylocation = "file://${config.sops.secrets."zfs/media_key".path}";
+              recordsize = "1M";
+            };
+          };
+          databases = {
+            type = "zfs_fs";
+            mountpoint = "/zp0/databases";
+            options = {
+              mountpoint = "legacy";
+              encryption = "aes-256-gcm";
+              keyformat = "passphrase";
+              keylocation = "file://${config.sops.secrets."zfs/databases_key".path}";
+              recordsize = "16K";
             };
           };
         };

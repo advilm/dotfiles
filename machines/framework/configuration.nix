@@ -1,4 +1,8 @@
-_: {
+{
+  user,
+  pkgs,
+  ...
+}: {
   hardware.facter.reportPath = ./facter.json;
 
   fileSystems."/" = {
@@ -15,14 +19,14 @@ _: {
     ];
   };
 
+  environment.systemPackages = with pkgs; [
+    android-tools
+  ];
+  users.users.${user}.extraGroups = ["adbusers"];
+
   swapDevices = [
     {device = "/dev/disk/by-uuid/7bf6db1f-0128-4489-9b54-31d8101e7eee";}
   ];
-
-  # boot.kernelParams = [
-  #   "i915.force_probe=!9a49"
-  #   "xe.force_probe=9a49"
-  # ];
 
   systemd.sleep.settings.Sleep.HibernateDelaySec = "1h";
   services.logind.settings.Login = {
@@ -57,6 +61,16 @@ _: {
   programs.ghidra = {
     enable = true;
     gdb = true;
+  };
+
+  services.flatpak.enable = true;
+
+  systemd.services.flatpak-repo = {
+    wantedBy = ["multi-user.target"];
+    path = [pkgs.flatpak];
+    script = ''
+      flatpak remote-add --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+    '';
   };
 
   services.thermald.enable = true;

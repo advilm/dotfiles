@@ -29,8 +29,8 @@ in {
       src = pkgs.fetchFromGitHub {
         owner = "advilm";
         repo = "Waybar";
-        rev = "60e8c38cbdfdd4484e9d19ab59d04524c73a633c";
-        sha256 = "sha256-s648edbzaZt/4DRvyCpWHnjcbN7nxU9Fj7VZ+irRQ/8=";
+        rev = "5b14ed7a55f9ab2404a550e2df212ea124964305";
+        sha256 = "sha256-PfW8o+XOZTQx0uYqr6STwq5aSJSEwsMAwZuKHdGYcQ0=";
       };
     });
 

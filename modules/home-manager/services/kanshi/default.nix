@@ -27,8 +27,8 @@ _: {
       {
         output = {
           criteria = "Samsung Electric Company SAMSUNG 0x01000E00";
-          mode = "3840x2160@30.000000";
-          scale = 2.0;
+          mode = "2560x1440@59.999";
+          scale = 1.0;
         };
       }
       {

@@ -15,7 +15,6 @@ _: {
     css.enable = true;
     html.enable = true;
     sql.enable = true;
-    java.enable = true;
     typescript.enable = true;
     lua.enable = true;
     python.enable = true;
