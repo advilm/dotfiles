@@ -1,3 +1,3 @@
 _: {
-  flake.registry.ghostty.homeManager = _settings: import ../../../modules/home-manager/programs/ghostty;
+  flake.modules.homeManager.ghostty = import ../../../modules/home-manager/programs/ghostty;
 }

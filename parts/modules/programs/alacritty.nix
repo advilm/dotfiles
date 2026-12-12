@@ -1,3 +1,3 @@
 _: {
-  flake.registry.alacritty.homeManager = _settings: import ../../../modules/home-manager/programs/alacritty;
+  flake.modules.homeManager.alacritty = import ../../../modules/home-manager/programs/alacritty;
 }

@@ -1,3 +1,3 @@
 _: {
-  flake.registry.cosmic.nixos = _settings: import ../../../modules/nixos/desktops/cosmic;
+  flake.modules.nixos.cosmic = import ../../../modules/nixos/desktops/cosmic;
 }

@@ -6,33 +6,6 @@
 }: let
   inherit (inputs.nixpkgs) lib;
 
-  scanModules = root: let
-    walk = dir: let
-      entries = builtins.readDir dir;
-      childModules =
-        lib.foldlAttrs (
-          acc: name: type:
-            if type == "directory"
-            then acc // walk (dir + "/${name}")
-            else acc
-        ) {}
-        entries;
-      currentModule =
-        if entries ? "default.nix"
-        then {
-          ${builtins.baseNameOf dir} = dir + "/default.nix";
-        }
-        else {};
-    in
-      currentModule // childModules;
-  in
-    walk root;
-
-  moduleCatalog = {
-    nixos = scanModules ../modules/nixos;
-    homeManager = scanModules ../modules/home-manager;
-  };
-
   hosts = {
     pc = {
       user = "advil";
@@ -186,12 +159,10 @@
   mkTargetImports = target: moduleConfigs:
     lib.filter (module: module != null)
     (lib.mapAttrsToList (
-        name: settings: let
-          modulePath = lib.attrByPath [target name] null moduleCatalog;
+        name: _settings: let
+          module = lib.attrByPath [target name] null config.flake.modules;
         in
-          if modulePath == null
-          then null
-          else import modulePath
+          module
       )
       moduleConfigs);
 

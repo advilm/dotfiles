@@ -1,3 +1,3 @@
 _: {
-  flake.registry."obs-studio".nixos = settings: import ../../../modules/nixos/programs/obs-studio settings;
+  flake.modules.nixos.obs-studio = import ../../../modules/nixos/programs/obs-studio;
 }

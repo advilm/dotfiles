@@ -1,3 +1,3 @@
 _: {
-  flake.registry.openssh.nixos = _settings: import ../../../modules/nixos/services/openssh;
+  flake.modules.nixos.openssh = import ../../../modules/nixos/services/openssh;
 }

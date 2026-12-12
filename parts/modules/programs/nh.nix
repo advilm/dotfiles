@@ -1,3 +1,3 @@
 _: {
-  flake.registry.nh.nixos = _settings: import ../../../modules/nixos/programs/nh;
+  flake.modules.nixos.nh = import ../../../modules/nixos/programs/nh;
 }

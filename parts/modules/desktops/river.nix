@@ -1,4 +1,4 @@
 _: {
-  flake.registry.river.nixos = _settings: import ../../../modules/nixos/desktops/river;
-  flake.registry.river.homeManager = _settings: import ../../../modules/home-manager/desktops/river;
+  flake.modules.nixos.river = import ../../../modules/nixos/desktops/river;
+  flake.modules.homeManager.river = import ../../../modules/home-manager/desktops/river;
 }

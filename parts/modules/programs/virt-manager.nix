@@ -1,3 +1,3 @@
 _: {
-  flake.registry."virt-manager".nixos = _settings: import ../../../modules/nixos/programs/virt-manager;
+  flake.modules.nixos.virt-manager = import ../../../modules/nixos/programs/virt-manager;
 }

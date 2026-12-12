@@ -1,4 +1,4 @@
 _: {
-  flake.registry.niri.nixos = _settings: import ../../../modules/nixos/desktops/niri;
-  flake.registry.niri.homeManager = _settings: import ../../../modules/home-manager/desktops/niri;
+  flake.modules.nixos.niri = import ../../../modules/nixos/desktops/niri;
+  flake.modules.homeManager.niri = import ../../../modules/home-manager/desktops/niri;
 }

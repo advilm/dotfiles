@@ -1,3 +1,3 @@
 _: {
-  flake.registry.kanshi.homeManager = _settings: import ../../../modules/home-manager/services/kanshi;
+  flake.modules.homeManager.kanshi = import ../../../modules/home-manager/services/kanshi;
 }

@@ -1,3 +1,3 @@
 _: {
-  flake.registry.keyd.nixos = _settings: import ../../../modules/nixos/services/keyd;
+  flake.modules.nixos.keyd = import ../../../modules/nixos/services/keyd;
 }

@@ -1,4 +1,4 @@
 _: {
-  flake.registry.common.nixos = settings: import ../../modules/nixos/common;
-  flake.registry.common.homeManager = _settings: import ../../modules/home-manager/common;
+  flake.modules.nixos.common = import ../../modules/nixos/common;
+  flake.modules.homeManager.common = import ../../modules/home-manager/common;
 }

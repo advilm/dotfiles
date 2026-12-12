@@ -1,3 +1,3 @@
 _: {
-  flake.registry.git.homeManager = _settings: import ../../../modules/home-manager/programs/git;
+  flake.modules.homeManager.git = import ../../../modules/home-manager/programs/git;
 }

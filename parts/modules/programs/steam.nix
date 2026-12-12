@@ -1,3 +1,3 @@
 _: {
-  flake.registry.steam.nixos = _settings: import ../../../modules/nixos/programs/steam;
+  flake.modules.nixos.steam = import ../../../modules/nixos/programs/steam;
 }

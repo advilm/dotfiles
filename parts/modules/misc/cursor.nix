@@ -1,3 +1,3 @@
 _: {
-  flake.registry.cursor.homeManager = _settings: import ../../../modules/home-manager/misc/cursor;
+  flake.modules.homeManager.cursor = import ../../../modules/home-manager/misc/cursor;
 }

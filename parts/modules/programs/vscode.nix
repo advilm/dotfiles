@@ -1,3 +1,3 @@
 _: {
-  flake.registry.vscode.homeManager = _settings: import ../../../modules/home-manager/programs/vscode;
+  flake.modules.homeManager.vscode = import ../../../modules/home-manager/programs/vscode;
 }

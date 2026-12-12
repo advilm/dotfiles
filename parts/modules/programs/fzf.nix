@@ -1,3 +1,3 @@
 _: {
-  flake.registry.fzf.homeManager = _settings: import ../../../modules/home-manager/programs/fzf;
+  flake.modules.homeManager.fzf = import ../../../modules/home-manager/programs/fzf;
 }

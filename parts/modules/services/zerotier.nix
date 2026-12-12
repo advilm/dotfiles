@@ -1,3 +1,3 @@
 _: {
-  flake.registry.zerotier.nixos = _settings: import ../../../modules/nixos/services/zerotier;
+  flake.modules.nixos.zerotier = import ../../../modules/nixos/services/zerotier;
 }

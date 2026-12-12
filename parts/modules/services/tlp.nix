@@ -1,3 +1,3 @@
 _: {
-  flake.registry.tlp.nixos = settings: import ../../../modules/nixos/services/tlp;
+  flake.modules.nixos.tlp = import ../../../modules/nixos/services/tlp;
 }

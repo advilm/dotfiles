@@ -1,3 +1,3 @@
 _: {
-  flake.registry.anyrun.homeManager = _settings: import ../../../modules/home-manager/programs/anyrun;
+  flake.modules.homeManager.anyrun = import ../../../modules/home-manager/programs/anyrun;
 }

@@ -1,3 +1,3 @@
 _: {
-  flake.registry.gammastep.homeManager = _settings: import ../../../modules/home-manager/services/gammastep;
+  flake.modules.homeManager.gammastep = import ../../../modules/home-manager/services/gammastep;
 }

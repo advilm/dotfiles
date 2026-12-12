@@ -1,3 +1,3 @@
 _: {
-  flake.registry.brightnessctl.homeManager = _settings: import ../../../modules/home-manager/programs/brightnessctl;
+  flake.modules.homeManager.brightnessctl = import ../../../modules/home-manager/programs/brightnessctl;
 }

@@ -1,5 +1,5 @@
 _: {
-  flake.registry.discord.homeManager = _settings: { pkgs, ... }: {
+  flake.modules.homeManager.discord = { pkgs, ... }: {
     home.packages = [ pkgs.discord ];
   };
 }
