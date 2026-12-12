@@ -231,7 +231,7 @@ in {
         }
     }
     window-rule {
-        match app-id="firefox|vesktop|spotify|org.jellyfin.JellyfinDesktop"
+        match app-id="firefox|discord|spotify|org.jellyfin.JellyfinDesktop"
         open-maximized-to-edges true
     }
     window-rule {
